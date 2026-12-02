@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- vite 8.4.1 (was 8.4.0).
+
 ## 0.1.3 - 2026-11-26
 
 - vite 8.3.7 (was 8.3.6).
