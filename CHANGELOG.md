@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- @playwright/test 1.65.2 (was 1.65.1).
+
 ## 0.1.3 - 2026-11-26
 
 - vite 8.3.7 (was 8.3.6).
