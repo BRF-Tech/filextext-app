@@ -22,7 +22,7 @@
     "serve": "node dev/serve.mjs"
   },
   "dependencies": {
-    "fflate": "0.8.3"
+    "fflate": "0.8.4"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1",
