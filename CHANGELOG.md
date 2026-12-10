@@ -3,6 +3,7 @@
 ## Unreleased
 
 - @playwright/test 1.65.2 (was 1.65.1).
+- @types/node 22.20.8 (was 22.20.7).
 
 ## 0.1.5 - 2026-12-08
 
