@@ -6,6 +6,7 @@
 - @types/node 22.20.8 (was 22.20.7).
 - @playwright/test 1.66.0 (was 1.65.2).
 - vite 8.4.3 (was 8.4.2).
+- vite 8.4.4 (was 8.4.3).
 
 ## 0.1.5 - 2026-12-08
 
