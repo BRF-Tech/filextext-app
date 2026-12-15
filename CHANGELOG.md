@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.6 - 2026-12-15
 
 - @playwright/test 1.65.2 (was 1.65.1).
 - @types/node 22.20.8 (was 22.20.7).
