@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- @playwright/test 1.66.1 (was 1.66.0).
+
 ## 0.1.6 - 2026-12-15
 
 - @playwright/test 1.65.2 (was 1.65.1).
