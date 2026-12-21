@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.7 - 2026-12-21
 
 - @playwright/test 1.66.1 (was 1.66.0).
 - typescript 7.1.2 (was 7.0.2).
