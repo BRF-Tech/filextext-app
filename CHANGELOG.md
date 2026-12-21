@@ -4,6 +4,7 @@
 
 - @playwright/test 1.66.1 (was 1.66.0).
 - typescript 7.1.2 (was 7.0.2).
+- vite 8.4.5 (was 8.4.4).
 
 ## 0.1.6 - 2026-12-15
 
