@@ -49,7 +49,7 @@
   "ui": {
     "bundle": {
       "url": "https://github.com/BRF-Tech/filextext-app/releases/download/{tag}/ui.zip",
-      "sha256": "f1d1496d545e995793d3e795368873964f665e6c1bae19f3edf48aa7fee70341"
+      "sha256": "6c9eef4f05a0e5f2f41dfe29b3063f94354443cacb2529cf7e1ecd9c7c4b31de"
     },
     "download": true
   },
